@@ -1,3 +1,19 @@
 Welcome to the Advanced-Software-Engineering wiki!
 
-1. 
+
+                                             Lab1
+
+
+Task 1:
+ Create a class diagram for an online chat application.
+
+
+Task 2:
+Create Zen Hub tools account and create board, iteration, milestone , graph.
+
+Task 3:
+Create wiki page for assignment
+
+Task 4:
+
+
