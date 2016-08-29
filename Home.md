@@ -15,5 +15,6 @@ Task 3:
 Create wiki page for assignment
 
 Task 4:
+Create GitHub repository and clone to machine
 
 
