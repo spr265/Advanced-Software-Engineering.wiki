@@ -6,7 +6,7 @@ Welcome to the Advanced-Software-Engineering wiki!
 [Task1](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/source/lab1/Task1.vsdx)
  Create a class diagram for an online chat application.
 
-Task 2:
+[Task2](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/source/lab1/Task2.docx)
 Create Zen Hub tools account and create board, iteration, milestone , graph.
 
 Task 3:
