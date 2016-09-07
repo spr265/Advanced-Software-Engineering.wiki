@@ -15,7 +15,7 @@ User can create an account.
 
 Home Page:
 
-Upon on of Login user is navigated to the home page, where user can get directions in the google map.
+AFter Login user is navigated to the home page, where user can get directions in the google map.
 
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab2/Documentation/Home%20Page.PNG)
 
