@@ -21,7 +21,7 @@ User enters the facebook credentials then its navigated to a mashup application 
 
 Upon giving the URL of above image, an output is created as 
 
-![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab3/Documentation/image1_tags.PNG)
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab3/Documentation/Image1_tags.PNG)
 
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab3/Documentation/image2.PNG)
 
