@@ -47,3 +47,11 @@ URL of 2nd barcode
 Output of 2nd barcode
 
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab3/Documentation/barcode2_details.PNG)
+
+4. Using IntelliJ IDEA 2016.2.2 to validate code
+
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab3/Documentation/barcodescanner_html_validation.PNG)
+
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab3/Documentation/clarifoi_html_code_validating.PNG)
+
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab3/Documentation/index_html_code_validating.PNG)
