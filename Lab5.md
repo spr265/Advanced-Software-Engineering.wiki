@@ -42,8 +42,10 @@ Image 2 Output of both face detection and tags in a single page.
 Upon clicking on logout button at the bottom of the page, its navigated to "Login Page".
 
 
+Unit Test Case for the Mash Up Application
 
 
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab5/documentation/Unit%20Test%20Cases.PNG)
 
 
 References:
