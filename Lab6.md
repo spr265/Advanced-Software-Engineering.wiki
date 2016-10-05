@@ -11,29 +11,41 @@ Launch the application GoogleMapApplication
 
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab6/Documentation/launchApplication.PNG)
 
+
 Login Page:
 
 User can either Login to home page or signup if he do not have a account.
 
+
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab6/Documentation/loginpage.PNG)
+
 
 When user clicks on signup, he is navigated to SignUp page.
 
+
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab6/Documentation/signup_page.PNG)
+
 
 In the signUp page, a user has to give basic details like first name, last name, email, password, address and select an image from camera or gallery.
 
+
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab6/Documentation/addphoto.PNG)
+
 
 Browse the image from library.
 
+
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab6/Documentation/ImageInLibrary.PNG)
+
 
 After selecting the image and filling up all the details.
 
+
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab6/Documentation/signup_aftercredentials.PNG)
 
+
 After clicking on " Create Account" it is navigated to Home Page where a user can see the image he had uploaded in signup along with his current address.
+
 
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab6/Documentation/HomePage_Address.PNG)
 
