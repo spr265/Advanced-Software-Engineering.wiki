@@ -69,6 +69,16 @@ When a user cancel to enter the pin.
 
 
 
+References:
+
+1. [http://thejackalofjavascript.com/getting-started-with-ngcordova/](http://thejackalofjavascript.com/getting-started-with-ngcordova/)
+
+2. [http://ngcordova.com/](http://ngcordova.com/)
+
+3. Class Tutorial
+
+
+
 
 
 
