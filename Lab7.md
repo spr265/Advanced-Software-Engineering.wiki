@@ -103,8 +103,8 @@ When the user clicks on Show a toast, the toast implemented here is "You clicked
 
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab7/document/screenshot/android/toastClicked.PNG)
 
-**ySlow**
----------
+**ySlow Performance**
+--------------------
 
 The grade of the application:
 
