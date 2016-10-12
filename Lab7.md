@@ -67,7 +67,41 @@ When a user cancel to enter the pin.
 
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab7/document/screenshot/android/cancelPin.PNG)
 
+**Social Share:**
+-----------------
 
+Web:
+
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab7/document/screenshot/web/social_share.PNG)
+
+Android:
+
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab7/document/screenshot/android/socialShare.PNG)
+
+When the user clicks on social share, all the applications installed in the emulate that would support the sharing will be populated.
+
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab7/document/screenshot/android/nativeShare.PNG)
+
+When the user clicks on messenger, the below page will be displayed.
+
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab7/document/screenshot/android/messageShare.PNG)
+
+**Toast Plugin:**
+-----------------
+
+Web:
+
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab7/document/screenshot/web/toast.PNG)
+
+Android:
+
+The toast implemented in this application is "Hello World".
+
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab7/document/screenshot/android/toastHello.PNG)
+
+When the user clicks on Show a toast, the toast implemented here is "You clicked a button!!"
+
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab7/document/screenshot/android/toastClicked.PNG)
 
 References:
 
