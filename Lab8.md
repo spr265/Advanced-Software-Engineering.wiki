@@ -43,23 +43,29 @@ Launch the appication will generate the below HTML page, which will help us for 
 
 For the generated 6 outputs, 6 test cases are executed.
 
-1. The functionality of the services are defined in ktomConvert and mtokConvert functions.
+
+The functionality of the services are defined in ktomConvert and mtokConvert functions.
 
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab8/Documentation/functionDeclerationForTest.PNG)
 
-2. Below are the three test cases written for ktomConvert
+
+Below are the three test cases written for ktomConvert
 
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab8/Documentation/kToMTestCases.PNG)
 
-3. Below are the three test cases written for mtokConvert
+
+ Below are the three test cases written for mtokConvert
 
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab8/Documentation/mToKTestCases.PNG)
 
-4. The test3() fails as the output is given as 19.69444444444444 instead of 19.694444444444443
+
+
+The test3() fails as the output is given as 19.69444444444444 instead of 19.694444444444443
 
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab8/Documentation/test3_Failed.PNG)
 
-5. Finally all the 6 test cases are pass.
+
+Finally all the 6 test cases are pass.
 
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab8/Documentation/AllPassTestCases.PNG)
 
