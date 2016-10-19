@@ -10,6 +10,10 @@
 
 **Working:**
 
+Launch the appication will generate the below HTML page, which will help us for passing the parameter and use the two service.
+
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab8/Documentation/index_page.PNG)
+
  1. Conversion of kmph to mph without any parameters
 
  ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab8/Documentation/ktoM%20Default.PNG)
@@ -36,6 +40,36 @@
 
 
 # Test Cases:
+
+For the generated 6 outputs, 6 test cases are executed.
+
+1. The functionality of the services are defined in ktomConvert and mtokConvert functions.
+
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab8/Documentation/functionDeclerationForTest.PNG)
+
+2. Below are the three test cases written for ktomConvert
+
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab8/Documentation/kToMTestCases.PNG)
+
+3. Below are the three test cases written for mtokConvert
+
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab8/Documentation/mToKTestCases.PNG)
+
+4. The test3() fails as the output is given as 19.69444444444444 instead of 19.694444444444443
+
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab8/Documentation/test3_Failed.PNG)
+
+5. Finally all the 6 test cases are pass.
+
+![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab8/Documentation/AllPassTestCases.PNG)
+
+
+References:
+
+1. Class tutorial
+2. [https://www.checkyourmath.com/convert/speed/per_hour/mph_km_per_hour.php](https://www.checkyourmath.com/convert/speed/per_hour/mph_km_per_hour.php)
+3. [http://www.w3schools.com/](http://www.w3schools.com/)
+
 
 
 
