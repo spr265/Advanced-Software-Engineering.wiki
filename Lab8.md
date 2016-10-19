@@ -14,7 +14,7 @@ Launch the appication will generate the below HTML page, which will help us for 
 
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab8/Documentation/index_page.PNG)
 
- 1. Conversion of kmph to mph without any parameters
+ 1. Conversion of kmph to mph without any parameters as 36.0
 
  ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab8/Documentation/ktoM%20Default.PNG)
 
@@ -26,7 +26,7 @@ Launch the appication will generate the below HTML page, which will help us for 
 
  ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab8/Documentation/ktoM%20with%2070.9.PNG)
 
- 4. Conversion of mph to kmph without any parameter
+ 4. Conversion of mph to kmph without any parameter 10.0
 
 ![](https://github.com/sujitha93/Advanced-Software-Engineering/blob/master/lab8/Documentation/mToK%20Default.PNG)
 
