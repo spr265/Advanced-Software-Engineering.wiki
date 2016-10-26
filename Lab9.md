@@ -2,6 +2,11 @@
 
 ## Application : A simple web mashup application using restful API to search for popular video and Wikipedia.
  
+## Technology Used:
+1. node.js
+2. javascript
+3. HTML
+
 ## Tools:
 
 1. JetBrains WebStorm 2016.2.2
