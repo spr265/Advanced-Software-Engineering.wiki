@@ -1,8 +1,18 @@
 
                                                     # Lab10
 
-Application: 
+# Application: Simple REST web application where the data during registration is saved into MongoDB and CRUD operations are performed. 
 
+# Technology Used:
+
+1. HTML
+2. Java Script
+3. node.js
+
+# Tools:
+1. JetBrains WebStorm 2016.2.2
+2. MongoDB
+3. Amazon web services
 
 #  AWS URL
 
